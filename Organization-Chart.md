@@ -1,1 +1,1 @@
-![org_chart_ver1](https://github.com/ccondie/SurviveTheNight/tree/master/wiki_assets/org_chart_ver1.png)
+![org_chart_ver1](https://github.com/ccondie/SurviveTheNight/wiki_assets/org_chart_ver1.png)
