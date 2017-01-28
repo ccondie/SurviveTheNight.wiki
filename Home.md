@@ -10,4 +10,9 @@ Welcome to the Survive The Night wiki!
 * [[Feature Dump]]
 * [[Visual Style Reference]]
 
-
+## Team Members
+* Clayton Condie -- Chief Architect
+* John Larson -- Team Manager
+* J.R. Walther -- Front End Manager
+* Jon Francis -- Back End Manager
+* Andrew Manwaring -- Quality Assurance
