@@ -8,5 +8,6 @@ Welcome to the Survive The Night wiki!
 
 ## Other
 * [[Feature Dump]]
+* [[Visual Style Reference]]
 
 
