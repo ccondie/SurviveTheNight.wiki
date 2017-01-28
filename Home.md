@@ -4,6 +4,6 @@ Welcome to the Survive The Night wiki!
 * [[Organization Chart]] 
 
 ## Release Timeline
-* Minimal Viable Product - v0.0.0
+* 0.0.0 - [Minimal Viable Product](https://github.com/ccondie/SurviveTheNight/wiki/Release-0.0.0-%E2%80%90-MVP)
 
 
