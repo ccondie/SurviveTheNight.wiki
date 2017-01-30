@@ -2,6 +2,8 @@
 5 Players
 
 * Drop in Multi-player
+
+* Leave and Return - Inventory/Level/Location/Combat same
   
 Large Fixed Map
   
