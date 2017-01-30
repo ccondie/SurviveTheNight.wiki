@@ -1,6 +1,8 @@
 # Functional Requirements:
 5 Players
+  
 Large Fixed Map
+  
 Resource Collection
 Item Crafting
 Construction
