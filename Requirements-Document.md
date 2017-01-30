@@ -1,5 +1,7 @@
 # Functional Requirements:
 5 Players
+
+* Drop in Multi-player
   
 Large Fixed Map
   
@@ -30,6 +32,10 @@ Chat
 Player Combat
 
 Real-time Movement
+
+Movement Limitation
+
+
 
 # Non-functional Requirements:
 Server can handle 100 players
