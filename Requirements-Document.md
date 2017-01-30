@@ -4,19 +4,32 @@
 Large Fixed Map
   
 Resource Collection
+  
 Item Crafting
+  
 Construction
+  
 Inventory
+  
 Skill Influence
+  
 Combat
+  
 Day/Night Cycle
+  
 Random Enemies
+  
 Sound FX
+  
 Music
+  
 Animation
 
 Chat
+  
 Player Combat
+
+Real-time Movement
 
 # Non-functional Requirements:
 Server can handle 100 players
