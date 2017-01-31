@@ -12,7 +12,7 @@ Welcome to the Survive The Night wiki!
 * [[Enemies]]
 * Resources and Resource Collection
 * Item Crafting
-* Construction
+* Construction and Structures
 
 ## Other
 * [[Glossary of Terms]]
