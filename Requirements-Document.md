@@ -1,4 +1,4 @@
-# Functional Requirements:
+# Game play Feature Requirements:
 
 1. Large Fixed Map
 
@@ -30,7 +30,7 @@
 
 1. Player Levels       
 
-# Non-functional Requirements:
+# Non-Critical Game play Features:
 Server can handle 100 players
 
 ## Space Requirements:
