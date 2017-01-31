@@ -8,7 +8,7 @@
 
 1. Real-time Movement
 
-  * Skill Influence
+  * Movement Limitation
 
 1. Multiplayer
 
