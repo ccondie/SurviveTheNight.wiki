@@ -16,6 +16,7 @@ Welcome to the Survive The Night wiki!
 
 ## Other
 * [[Glossary of Terms]]
+* [[Meeting Notes]]
 * [[Feature Dump]]
 * [[Visual Style Reference]]
 
