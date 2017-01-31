@@ -6,15 +6,15 @@
 
 2. Real-time Movement
 
-* Skill Influence
+  * Skill Influence
 
 3. Multiplayer
 
-* 5 Players
+  * 5 Players
 
-* Drop in
+  * Drop in
 
-* Leave and Return - Inventory/Level/Location/Combat same
+  * Leave and Return - Inventory/Level/Location/Combat same
   
 4. Day/Night Cycle
 
