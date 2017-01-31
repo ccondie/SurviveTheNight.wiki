@@ -6,11 +6,11 @@
 
   * Random Enemies
 
-2. Real-time Movement
+1. Real-time Movement
 
   * Skill Influence
 
-3. Multiplayer
+1. Multiplayer
 
   * 5 Players
 
@@ -18,7 +18,7 @@
 
   * Leave and Return - Inventory/Level/Location/Combat same
   
-4. Day/Night Cycle
+1. Day/Night Cycle
   
 1. Resource/Weapon Collection
   
@@ -26,23 +26,7 @@
 
 1. Item Crafting
   
-1. Construction
-        
-Sound FX
-  
-Music
-  
-Animation
-
-Chat
-  
-Player vs. Player Combat
-
-World Generation
-
-Active Inventory
-
-Additional Combat Actions
+1. Construction        
 
 # Non-functional Requirements:
 Server can handle 100 players
@@ -60,3 +44,21 @@ Server can handle 100 players
 ## Usability Requirements:
 
 # Decisions:
+
+We have decided not to include these features for this semester.
+
+* Sound FX
+  
+* Music
+  
+* Animation
+
+* Chat
+  
+* Player vs. Player Combat
+
+* World Generation
+
+* Active Inventory
+
+* Additional Combat Actions
