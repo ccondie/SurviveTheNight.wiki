@@ -1,10 +1,23 @@
 # Functional Requirements:
-5 Players
 
-* Drop in Multi-player
+1. Combat
+
+* Random Enemies
+
+2. Real-time Movement
+
+* Skill Influence
+
+3. Multiplayer
+
+* 5 Players
+
+* Drop in
 
 * Leave and Return - Inventory/Level/Location/Combat same
   
+4. Day/Night Cycle
+
 Large Fixed Map
   
 Resource Collection
@@ -14,15 +27,7 @@ Item Crafting
 Construction
   
 Inventory
-  
-Skill Influence
-  
-Combat
-  
-Day/Night Cycle
-  
-Random Enemies
-  
+       
 Sound FX
   
 Music
@@ -32,8 +37,6 @@ Animation
 Chat
   
 Player Combat
-
-Real-time Movement
 
 Movement Limitation
 
