@@ -5,3 +5,6 @@
   * Barricade
   * Wall
   * Fort
+  * Automated Turret
+  * Artillery
+  * Vehicles
