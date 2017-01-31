@@ -4,7 +4,7 @@
 * Develop basic data model
 * Play with game mechanics
 
-### Features (work in progress)
+### Features
 * Ability to load/control character
 * Single Player
 * Mouse interaction
