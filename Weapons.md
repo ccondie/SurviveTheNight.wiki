@@ -6,10 +6,16 @@
   * Rifle
   * Semi-automatic Rifle
   * Automatic Rifle
-  * Nerf
-  * Air soft
-  * BB Gun
+  * Needlegun
+  * Airsoft Gun
+  * Pellet/BB Gun
   * Official Red Ryder Carbine-Action Two-Hundred-Shot Range Model Air Rifle
+  * Tranquillizer gun
+  * Staple gun
+  * Nail gun
+  * Paintball gun
+  * Nerf Blaster
+  * Super Soaker
 * Melee Weapons
   * Axes
   * Swords
@@ -23,6 +29,9 @@
   * Sai
   * Knife
   * Whip
+  * Drill
+  * Mace
+  * Flail
 * Heavy Weapons
   * Rocket Launcher/Bazooka
   * RPG
@@ -33,6 +42,13 @@
   * Boomerang
   * Shruiken
   * Grenade
+  * Dart
+* Pole Arms
+  * Javelin
+  * Spear
+  * Pike
+  * Lance
+  * Halberd  
 * Ranged
   * Simple bow
   * Longbow
