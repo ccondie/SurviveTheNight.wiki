@@ -28,7 +28,7 @@
   
 1. Construction 
 
-1. Player Level       
+1. Player Levels       
 
 # Non-functional Requirements:
 Server can handle 100 players
