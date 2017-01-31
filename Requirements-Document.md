@@ -1,4 +1,5 @@
-# Game play Feature Requirements:
+# Semester Scope Features
+## Game play Feature Requirements:
 1. Large Fixed Map
 2. Combat
   * Random Enemies
