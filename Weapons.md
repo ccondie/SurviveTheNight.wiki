@@ -45,7 +45,7 @@
   * RPG
   * Laser
   * Flamethrower
-  * Artillery
+* Artillery
    * Gatling gun
    * Howitzer
    * Mortar
