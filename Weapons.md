@@ -33,6 +33,7 @@
   * Knife
   * Butter knife
   * Steak knife
+  * Cleaver
   * Whip
   * Drill
   * Mace
