@@ -30,6 +30,7 @@
   * Sai
   * Knife
   * Butter knife
+  * Steak knife
   * Whip
   * Drill
   * Mace
