@@ -20,14 +20,14 @@
   
 4. Day/Night Cycle
   
-Resource Collection
+1. Resource/Weapon Collection
   
-Item Crafting
+1. Inventory
+
+1. Item Crafting
   
-Construction
-  
-Inventory
-       
+1. Construction
+        
 Sound FX
   
 Music
@@ -36,9 +36,7 @@ Animation
 
 Chat
   
-Player Combat
-
-Movement Limitation
+Player vs. Player Combat
 
 World Generation
 
