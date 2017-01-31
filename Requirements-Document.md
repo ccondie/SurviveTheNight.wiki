@@ -26,7 +26,9 @@
 
 1. Item Crafting
   
-1. Construction        
+1. Construction 
+
+1. Player Level       
 
 # Non-functional Requirements:
 Server can handle 100 players
