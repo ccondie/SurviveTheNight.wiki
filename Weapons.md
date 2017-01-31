@@ -1,6 +1,7 @@
 # Weapons
 
 * Fire Arms
+  * Shotgun
   * Revolver
   * Semi-automatic Pistol
   * Rifle
