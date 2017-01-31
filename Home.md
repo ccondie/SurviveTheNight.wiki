@@ -10,7 +10,7 @@ Welcome to the Survive The Night wiki!
 ## Feature Specs
 * [[Weapons]]
 * [[Enemies]]
-* Resources and Resource Collection
+* [[Resources and Resource Collection]]
 * Item Crafting
 * [[Construction and Structures]]
 
