@@ -62,3 +62,5 @@ We have decided not to include these features for this semester.
 * Active Inventory
 
 * Additional Combat Actions
+
+* Skill Influence
