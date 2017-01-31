@@ -29,10 +29,17 @@
   * Katana
   * Sai
   * Knife
+  * Butter knife
   * Whip
   * Drill
   * Mace
   * Flail
+  * Pitchfork
+  * Fork
+  * Trident
+  * Steel pipe
+  * Tree branch
+  * Pocket knife
 * Heavy Weapons
   * Rocket Launcher/Bazooka
   * RPG
