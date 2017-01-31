@@ -1,37 +1,19 @@
 # Game play Feature Requirements:
-
 1. Large Fixed Map
-
-1. Combat
-
+2. Combat
   * Random Enemies
-
-1. Real-time Movement
-
+3. Real-time Movement
   * Movement Limitation
-
-1. Multiplayer
-
+4. Multiplayer
   * 5 Players
-
   * Drop in
-
   * Leave and Return - Inventory/Level/Location/Combat same
-  
-1. Day/Night Cycle
-  
-1. Resource/Weapon Collection
-  
-1. Inventory
-
-1. Item Crafting
-  
-1. Construction 
-
-1. Player Levels       
-
-# Non-Critical Game play Features:
-Server can handle 100 players
+5. Day/Night Cycle
+6. Resource/Weapon Collection
+7. Inventory
+8. Item Crafting
+9. Construction 
+10. Player Levels       
 
 ## Space Requirements:
 
@@ -45,24 +27,17 @@ Server can handle 100 players
 
 ## Usability Requirements:
 
-# Decisions:
+
+# Out of Scope Features:
 
 We have decided not to include these features for this semester.
-
+* Server optimization to 100 players
 * Sound FX
-  
 * Music
-  
 * Animation
-
 * Chat
-  
 * Player vs. Player Combat
-
 * World Generation
-
 * Active Inventory
-
 * Additional Combat Actions
-
 * Skill Influence
