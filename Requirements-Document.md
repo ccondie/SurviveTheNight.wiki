@@ -42,6 +42,10 @@ Movement Limitation
 
 World Generation
 
+Active Inventory
+
+Additional Combat Actions
+
 # Non-functional Requirements:
 Server can handle 100 players
 
