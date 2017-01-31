@@ -43,9 +43,13 @@
 * Heavy Weapons
   * Rocket Launcher/Bazooka
   * RPG
-  * Stationary Machine Guns?
   * Laser
   * Flamethrower
+  * Artillery
+   * Gatling gun
+   * Howitzer
+   * Mortar
+   * Minigun
 * Throwables
   * Boomerang
   * Shruiken
