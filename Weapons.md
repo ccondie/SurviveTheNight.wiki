@@ -17,6 +17,8 @@
   * Paintball gun
   * Nerf Blaster
   * Super Soaker
+  * Railgun
+  * Coilgun
 * Melee Weapons
   * Axes
   * Swords
