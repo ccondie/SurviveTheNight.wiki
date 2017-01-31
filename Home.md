@@ -15,6 +15,7 @@ Welcome to the Survive The Night wiki!
 * Construction
 
 ## Other
+* [[Glossary of Terms]]
 * [[Feature Dump]]
 * [[Visual Style Reference]]
 
