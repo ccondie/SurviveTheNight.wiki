@@ -2,7 +2,7 @@
 
 1. Combat
 
-* Random Enemies
+  * Random Enemies
 
 2. Real-time Movement
 
