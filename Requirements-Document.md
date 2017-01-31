@@ -1,5 +1,7 @@
 # Functional Requirements:
 
+1. Large Fixed Map
+
 1. Combat
 
   * Random Enemies
@@ -17,8 +19,6 @@
   * Leave and Return - Inventory/Level/Location/Combat same
   
 4. Day/Night Cycle
-
-Large Fixed Map
   
 Resource Collection
   
