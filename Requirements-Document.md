@@ -17,18 +17,19 @@
 9. Construction 
 10. Player Levels       
 
-## Space Requirements:
+## Technical Requirements:
 
-## Performance Requirements:
+### Platform
 
-## Privacy Requirements:
+Game will operate as an executable file for versions of Windows from Windows 7 onward.
 
-## Safety Requirements:
+### Performance
 
-## Portability Requirements:
+When the server is running, the game's lag won't be more than 3 seconds.
 
-## Usability Requirements:
+### Safety
 
+Only the official clients can interact with the server's API in a way that will affect the game.
 
 # Out of Scope Features:
 
