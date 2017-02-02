@@ -1,4 +1,4 @@
-# Project Overview
+# Product Overview
 
 __Survive the Night__ is a multiplayer survival game. To be continued...
 
@@ -36,6 +36,10 @@ When the server is running, the game's lag won't be more than 3 seconds.
 ## Safety
 
 Only the official clients can interact with the server's API in a way that will affect the game.
+
+#Use Cases
+
+[[https://en.wikipedia.org/wiki/Use_case]]
 
 # Out of Scope Features:
 
