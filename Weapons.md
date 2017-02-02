@@ -44,6 +44,7 @@
   * Steel pipe
   * Tree branch
   * Pocket knife
+  * Fists
 * Heavy Weapons
   * Rocket Launcher/Bazooka
   * RPG
