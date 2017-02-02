@@ -1,24 +1,24 @@
 # Function Chart
 ### Low Fire Rate - Range vs. Damage
-|                                  |Short      |Medium      |Long      |
-|----------------------------------|-----------|------------|----------|
-|**Weak**                          |           |            |          |
-|**Regular**                       |           |            |          |
-|**Deadly**                        |           |            |          |
+|delete me     |Short                  |Medium                 |Long                   |
+|--------------|-----------------------|-----------------------|-----------------------|
+|**Weak**      |                       |                       |                       |
+|**Regular**   |Blunderbuss            |Blackpowder Rifle      |Single-Chamber Rifle   |
+|**Deadly**    |                       |                       |Mortar                 |
 
 ### Regular Fire Rate - Range vs. Damage
-|                                  |Short      |Medium      |Long      |
-|----------------------------------|-----------|------------|----------|
-|**Weak**                          |           |            |          |
-|**Regular**                       |           |            |          |
-|**Deadly**                        |           |            |          |
+|delete me     |Short                  |Medium                 |Long                   |
+|--------------|-----------------------|-----------------------|-----------------------|
+|**Weak**      |Slingshot              |BB Gun                 |                       |
+|**Regular**   |Pistol                 |Revolver               |Sniper Rifle (Semi)    |
+|**Deadly**    |                       |                       |Rocket Launcher        |
 
 ### High Fire Rate - Range vs. Damage
-|                                  |Short      |Medium      |Long      |
-|----------------------------------|-----------|------------|----------|
-|**Weak**                          |           |            |          |
-|**Regular**                       |           |            |          |
-|**Deadly**                        |           |            |          |
+|delete me     |Short                  |Medium                 |Long                   |
+|--------------|-----------------------|-----------------------|-----------------------|
+|**Weak**      |Marble Thrower         |                       |                       |
+|**Regular**   |Uzi                    |SMG                    |Machine Gun            |
+|**Deadly**    |Arc Caster             |                       |Laser Pulse Rifle      |
 
 # Weapons List
 
