@@ -1,5 +1,8 @@
 # Overview
 # Scope
+
+These requirements cover what we expect to produce by the end of the semester.
+
 #Features
 1. Large Fixed Map
 2. Combat
