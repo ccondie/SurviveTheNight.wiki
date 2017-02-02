@@ -8,6 +8,7 @@ Welcome to the Survive The Night wiki!
 * [0.0.0 - Minimal Viable Product](https://github.com/ccondie/SurviveTheNight/wiki/Release-0.0.0-%E2%80%90-MVP)
 
 ## Feature Specs
+* [[User Interface]]
 * [[Weapons]]
 * [[Enemies]]
 * [[Resources and Resource Collection]]
