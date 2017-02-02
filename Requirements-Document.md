@@ -1,6 +1,6 @@
 # Overview
-# Semester Scope Features
-## Game play Feature Requirements:
+# Scope
+#Features
 1. Large Fixed Map
 2. Combat
   * Random Enemies
@@ -17,17 +17,17 @@
 9. Construction 
 10. Player Levels       
 
-## Technical Requirements:
+# Technical Requirements:
 
-### Platform
+## Platform
 
 Game will operate as an executable file for versions of Windows from Windows 7 onward.
 
-### Performance
+## Performance
 
 When the server is running, the game's lag won't be more than 3 seconds.
 
-### Safety
+## Safety
 
 Only the official clients can interact with the server's API in a way that will affect the game.
 
@@ -42,6 +42,5 @@ We have decided not to include these features for this semester.
 * Chat
 * Player vs. Player Combat
 * World Generation
-* Active Inventory
 * Additional Combat Actions
 * Skill Influence
