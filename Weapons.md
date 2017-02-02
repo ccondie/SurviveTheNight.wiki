@@ -1,24 +1,24 @@
 # Function Chart
 ### Low Fire Rate - Range vs. Damage
-||Short|Medium|Long|
+|                                  |Short      |Medium      |Long      |
 |----------------------------------|-----------|------------|----------|
-|**Weak**||||
-|**Regular**||||
-|**Deadly**||||
+|**Weak**                          |           |            |          |
+|**Regular**                       |           |            |          |
+|**Deadly**                        |           |            |          |
 
-### Regular Fire Rate
-||Short|Medium|Long|
+### Regular Fire Rate - Range vs. Damage
+|                                  |Short      |Medium      |Long      |
 |----------------------------------|-----------|------------|----------|
-|**Weak**||||
-|**Regular**||||
-|**Deadly**||||
+|**Weak**                          |           |            |          |
+|**Regular**                       |           |            |          |
+|**Deadly**                        |           |            |          |
 
-### High Fire Rate
-||Short|Medium|Long|
+### High Fire Rate - Range vs. Damage
+|                                  |Short      |Medium      |Long      |
 |----------------------------------|-----------|------------|----------|
-|**Weak**||||
-|**Regular**||||
-|**Deadly**||||
+|**Weak**                          |           |            |          |
+|**Regular**                       |           |            |          |
+|**Deadly**                        |           |            |          |
 
 # Weapons List
 
