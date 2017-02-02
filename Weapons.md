@@ -1,9 +1,24 @@
 # Function Chart
-|                                  |short range|medium range|long range|
+### Low Fire Rate - Range vs. Damage
+||Short|Medium|Long|
 |----------------------------------|-----------|------------|----------|
-|**small damage/high rate of fire**|Uzi|?|Minigun?|
-|**medium dam/med rate of fire**   |Standard Pistol|?|Semi-Auto Rifle|
-|**high dam./low rate of fire**    |Shotgun|Revolver|Bolt Action Sniper Rifle|
+|**Weak**||||
+|**Regular**||||
+|**Deadly**||||
+
+### Regular Fire Rate
+||Short|Medium|Long|
+|----------------------------------|-----------|------------|----------|
+|**Weak**||||
+|**Regular**||||
+|**Deadly**||||
+
+### High Fire Rate
+||Short|Medium|Long|
+|----------------------------------|-----------|------------|----------|
+|**Weak**||||
+|**Regular**||||
+|**Deadly**||||
 
 # Weapons List
 
