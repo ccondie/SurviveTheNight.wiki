@@ -27,15 +27,23 @@ These requirements cover what we expect to produce by the end of the semester.
 
 ## Platform
 
-Game will operate as an executable file for versions of Windows from Windows 7 onward.
+*Game will operate as an executable file for versions of Windows from Windows 7 onward.
 
 ## Performance
 
-When the server is running, the game's lag won't be more than 3 seconds.
+*When the server is running, the game's lag won't be more than 3 seconds.
 
 ## Safety
 
-Only the official clients can interact with the server's API in a way that will affect the game.
+*Only the official clients can interact with the server's API in a way that will affect the game.
+
+## Usability
+
+*The game can be played with only a mouse.
+*Game mechanics could be easily ported to mobile devices.
+*On-screen instructions will help first-time users quickly understand gameplay.
+*All menus should be simple and easy to understand
+*Additional information about menus and game pieces and will be provided to the user with mouse rollover.
 
 #Use Cases
 
