@@ -20,6 +20,9 @@
   * Railgun
   * Coilgun
 * Melee Weapons
+  * Fists (initial)
+  * Boxing Gloves
+  * Brass Knuckles
   * Axes
   * Swords
   * Bats
@@ -44,7 +47,6 @@
   * Steel pipe
   * Tree branch
   * Pocket knife
-  * Fists
 * Heavy Weapons
   * Rocket Launcher/Bazooka
   * RPG
