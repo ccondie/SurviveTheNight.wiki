@@ -1,8 +1,17 @@
-# Weapons
+# Function Chart
+|                                  |short range|medium range|long range|
+|----------------------------------|-----------|------------|----------|
+|**small damage/high rate of fire**|Uzi|?|Minigun?|
+|**medium dam/med rate of fire**   |Standard Pistol|?|Semi-Auto Rifle|
+|**high dam./low rate of fire**    |Shotgun|Revolver|Bolt Action Sniper Rifle|
+
+# Weapons List
 
 * Fire Arms
-  * Shotgun
-  * Revolver
+  * **Shotgun**
+    * Close range
+    * Slow rate of fire
+  * **Revolver**
   * Semi-automatic Pistol
   * Rifle
   * Semi-automatic Rifle
