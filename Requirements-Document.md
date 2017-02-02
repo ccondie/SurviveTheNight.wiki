@@ -1,4 +1,7 @@
-# Overview
+# Project Overview
+
+__Survive the Night__ is a multiplayer survival game. To be continued...
+
 # Scope
 
 These requirements cover what we expect to produce by the end of the semester.
