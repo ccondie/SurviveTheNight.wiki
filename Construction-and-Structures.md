@@ -8,3 +8,4 @@
   * Automated Turret
   * Artillery
   * Vehicles
+  * Chests or Safes
