@@ -33,6 +33,7 @@
 # Out of Scope Features:
 
 We have decided not to include these features for this semester.
+* Customize your character
 * Server optimization to 100 players
 * Sound FX
 * Music
