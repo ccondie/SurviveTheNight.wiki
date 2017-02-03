@@ -68,11 +68,16 @@ These requirements cover what we expect to produce by the end of the semester.
 
   * Players can build structures on the map with the required items.
 
-10. Player Levels
+10. Item interaction
+
+  * Players can interact with certain items on the map
+    * Open/close/lock/unlock doors
+
+11. Player Levels
 
   * Players can increase in level with combat victories, time, and experience building and crafting. Higher levels give advantages in HP, Stamina, and Item abilities. However, as time goes on, the enemies can also increase in level.
 
-11. Gender Selection
+12. Gender Selection
   
   * When joining a game for the first time the player can select the gender of their avatar.
 
