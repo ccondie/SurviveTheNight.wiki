@@ -141,6 +141,7 @@ The game will be played in a 2D bird's-eye view similar to what is seen.
  * Performance
  * Usability
  * Graphics
+ * Item interaction
 
 ## Low Priority
  * Item Crafting
