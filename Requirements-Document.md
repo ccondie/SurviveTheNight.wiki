@@ -3,6 +3,10 @@
 __Survive the Night__ is a multiplayer survival game. To be continued...
 
 ## Audience
+
+This game is to be targeted at an English speaking community of people with Windows PCs and internet access that enjoy playing survival games or enjoy online multiplayer games.
+
+The game will be designed to be easy to expand the audience to other platforms and languages.
   
 # Scope
 
