@@ -73,6 +73,10 @@ The user interface will be as described.
 # Priorities
   
 # Aesthetics
+
+The game will be played in an eagle-eye view similar to what is seen.
+  
+[[Visual Style Reference]]
   
 # Use Cases
 
