@@ -108,7 +108,7 @@ The user interface will be as described.
 
 * Server will be backed up so that it can be restarted upon crash or closure
 
-# Aesthetics
+# Graphics
 
 The game will be played in an eagle-eye view similar to what is seen.
   
@@ -130,9 +130,9 @@ The game will be played in an eagle-eye view similar to what is seen.
  * Belt
  * Performance
  * Usability
+ * Graphics
 
 ## Low Priority
- * Aesthetics
  * Item Crafting
  * Construction
  * Equipment
@@ -149,7 +149,7 @@ The game will be played in an eagle-eye view similar to what is seen.
 
 We have decided not to include these features for this semester.
 
-* Customize your character
+* Customize your character (appearance and occupation)
 * Server optimization to 100 players
 * Sound FX
 * Music
