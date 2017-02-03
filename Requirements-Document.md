@@ -28,7 +28,13 @@ These requirements cover what we expect to produce by the end of the semester.
   
   * Players can join the game halfway through. Only one player is needed to start the game.
   
-  * Leave and Return - Inventory/Level/Location/Combat same
+  * Players can leave the game at will. However, the game will continue to run unless the player that created the game decides to shut it off. When a player who is not the original player returns to the game, their inventory, equipment, belt, level, HP, and stamina will all be the same. The will also return to the closest available location from where they left. However, the game may have changed drastically in the time they were absent.
+
+  * A player can quit the game, in which case their information will not be saved if they try and return. This is equivalent to being killed.
+
+  * The 5 player limit is on players that are alive in a game. For example, if 5 players have joined a game, but 4 have currently left the game, new players cannot join the game unless one of the other players quits or dies.
+
+  * Should the main player shut down the game, the game will pause, force all other players to leave the game, and will not continue to simulate days. The game will return exactly as it was when the main player turns it back on, with the exception that all the other players have been forced to leave and will have to return to continue playing.
   
 5. Day/Night Cycle
   * Zombies will randomly generate at night time.
