@@ -110,7 +110,7 @@ The user interface will be as described.
 
 # Graphics
 
-The game will be played in an eagle-eye view similar to what is seen.
+The game will be played in a 2D bird's-eye view similar to what is seen.
   
 [[Visual Style Reference]]
   
