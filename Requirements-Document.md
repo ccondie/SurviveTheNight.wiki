@@ -23,10 +23,16 @@ These requirements cover what we expect to produce by the end of the semester.
   * Combat involves a player and an enemy trading amounts of damage to HP (Health Points). The damage dealt, time between attacks, range of attack, and scope of attack can vary depending on: weapon type, enemy type, equipment, and the map. This combat format will also be extended to Enemy vs. Structure and Player vs. Structure situations.
 
   * All players have a default attack with their fists.
+
+  * Left-clicking on an enemy will cause the player to attack. If the player's current weapon is a melee weapon, the player will move to an adjacent square before attacking. If the current weapon is a ranged weapon, and the player is within range, he will fire from where he stands. If the player is not within range, he will move to be just within the range of the enemy and fire.
   
 3. Real-time Movement
 
   * Movement will not be turn-based but real-time. However, the amount of movement and actions a player can perform in a given day will be limited by a Stamina meter.
+
+  * The user will click on the square they want to move to. Double clicking will cause the player to run to that square. Clicking on an item on the map (e.g. a door) will cause the player to move to an adjacent square and perform the default interaction with that item.
+
+  * If two players try to move into the same square at the same (or close to the same) time, the server will allow the first player to occupy the desired square, and inform the second player that they will occupy their original square.
   
 4. Multiplayer
   
