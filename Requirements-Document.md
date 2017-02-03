@@ -15,13 +15,19 @@ These requirements cover what we expect to produce by the end of the semester.
 2. Combat
   
   * Combat involves a player and an enemy trading amounts of damage to HP (Health Points). The damage dealt, time between attacks, range of attack, and scope of attack can vary depending on: weapon type, enemy type, equipment, and the map. This combat format will also be extended to Enemy vs. Structure and Player vs. Structure situations.
-   
+  
 3. Real-time Movement
-  * Movement Limitation
+
+  * Movement will not be turn-based but real-time. However, the amount of movement and actions a player can perform in a given day will be limited by a Stamina meter.
+  
 4. Multiplayer
-  * 5 Players
-  * Drop in
+  
+  * Up to 5 players will be able to play the game concurrently. Players can cooperate with each other and also impede each other. If no other players join, the game will also function perfectly well as a single-player game.
+  
+  * Players can join the game halfway through. Only one player is needed to start the game.
+  
   * Leave and Return - Inventory/Level/Location/Combat same
+  
 5. Day/Night Cycle
   * Zombies will randomly generate at night time.
 6. Item Collection
