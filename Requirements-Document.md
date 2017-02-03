@@ -10,16 +10,12 @@ These requirements cover what we expect to produce by the end of the semester.
 
 1. Large Fixed Map
   
-The map will be sufficiently large for 5 players to cohabitate. The map will have an initial token state. Although the map tokens can change in game, every game will have the same inital token state. The map's terrain will not change in-game and will always be the same.
+  * The map will be sufficiently large for 5 players to cohabitate. The map will have an initial token state. Although the map tokens can change in game, every game will have the same inital token state. The map's terrain will not change in-game and will always be the same.
   
 2. Combat
   
-Combat involves a player and an enemy trading amounts of damage to HP (Health Points). The damage dealt, time between attacks, range of attack, and scope of attack can vary depending on: weapon type, enemy type, equipment, and the map. 
-  
-  * Random Enemies
-  
-Zombies will randomly generate at night time.
-  
+  * Combat involves a player and an enemy trading amounts of damage to HP (Health Points). The damage dealt, time between attacks, range of attack, and scope of attack can vary depending on: weapon type, enemy type, equipment, and the map. This combat format will also be extended to Enemy vs. Structure and Player vs. Structure situations.
+   
 3. Real-time Movement
   * Movement Limitation
 4. Multiplayer
@@ -27,6 +23,7 @@ Zombies will randomly generate at night time.
   * Drop in
   * Leave and Return - Inventory/Level/Location/Combat same
 5. Day/Night Cycle
+  * Zombies will randomly generate at night time.
 6. Item Collection
 7. Inventory
 8. Item Crafting
