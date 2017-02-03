@@ -108,6 +108,10 @@ The user interface will be as described.
 
 * Server will be backed up so that it can be restarted upon crash or closure
 
+## Quality
+
+* The user will not detect any bugs in their gameplay experience.
+
 # Graphics
 
 The game will be played in a 2D bird's-eye view similar to what is seen.
@@ -122,6 +126,7 @@ The game will be played in a 2D bird's-eye view similar to what is seen.
  * Multiplayer
  * Day/Night Cycle
  * Combat
+ * Quality
  * User Interface
 
 ## Medium Priority
