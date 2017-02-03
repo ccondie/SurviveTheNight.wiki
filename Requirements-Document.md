@@ -106,7 +106,7 @@ The user interface will be as described.
 
 * When the server is running, the game's lag won't be more than 3 seconds.
 
-## Safety
+## Security
 
 * Only the official clients can interact with the server's API in a way that will affect the game.
 
