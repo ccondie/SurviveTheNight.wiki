@@ -17,6 +17,8 @@ These requirements cover what we expect to produce by the end of the semester.
 2. Combat
   
   * Combat involves a player and an enemy trading amounts of damage to HP (Health Points). The damage dealt, time between attacks, range of attack, and scope of attack can vary depending on: weapon type, enemy type, equipment, and the map. This combat format will also be extended to Enemy vs. Structure and Player vs. Structure situations.
+
+  * All players have a default attack with their fists.
   
 3. Real-time Movement
 
@@ -37,12 +39,38 @@ These requirements cover what we expect to produce by the end of the semester.
   * Should the main player shut down the game, the game will pause, force all other players to leave the game, and will not continue to simulate days. The game will return exactly as it was when the main player turns it back on, with the exception that all the other players have been forced to leave and will have to return to continue playing.
   
 5. Day/Night Cycle
-  * Zombies will randomly generate at night time.
+
+  * Cycles are a fixed length of time, no longer than several minutes. The cycle happens in real-time and is the same for all players.
+
+  * Zombies will randomly generate at nighttime. Their movements will be random vectors, however they can be attracted by things (typically players) in their vicinity.
+  
 6. Item Collection
+
+  * Items that are on the map can be picked up when clicked on and the player moves to the position. These items are automatically added to the player's inventory.
+
 7. Inventory
+
+  * Players can view their inventory. Items can be dropped from their inventory to the map if there is space on the map.
+
+  * Players also have a belt of ten items. Items can be moved from their inventory to their belt or rearranged on their belt at any time. Players can only use items in their belt when in gameplay. The first item in their belt is what is rendered on their character and is the item they use for default actions. Players can easily cycle through their belt items.
+
+  * Players are also equipped with wearable items. The equipment screen is seen with the inventory screen and players can change their equipment at any time. The equipment will affect their abilities in combat
+
 8. Item Crafting
+
+  * Players can, from the inventory screen, use their items to craft new ones. 
+
 9. Construction 
+
+  * Players can build structures on the map with the required items.
+
 10. Player Levels
+
+  * Players can increase in level with combat victories, time, and experience building and crafting. Higher levels give advantages in HP, Stamina, and Item abilities. However, as time goes on, the enemies can also increase in level.
+
+11. Gender Selection
+  
+  * When joining a game for the first time the player can select the gender of their avatar.
 
 # User Interface 
 
@@ -76,13 +104,38 @@ The user interface will be as described.
 
 * Server will be backed up so that it can be restarted upon crash or closure
 
-# Priorities
-  
 # Aesthetics
 
 The game will be played in an eagle-eye view similar to what is seen.
   
 [[Visual Style Reference]]
+  
+# Priorities
+
+## High Priority
+ * Map
+ * Real-time Movement
+ * Multiplayer
+ * Day/Night Cycle
+ * Combat
+ * User Interface
+
+## Medium Priority
+ * Item Collection
+ * Inventory
+ * Belt
+ * Performance
+ * Usability
+
+## Low Priority
+ * Aesthetics
+ * Item Crafting
+ * Construction
+ * Equipment
+ * Gender Selection
+ * Safety
+ * Player Levels
+ * Reliability
   
 # Use Cases
 
