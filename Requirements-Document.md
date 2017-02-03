@@ -68,7 +68,9 @@ The user interface will be as described.
 
 * Server will be backed up so that it can be restarted upon crash or closure
 
-#Use Cases
+# Aesthetics
+  
+# Use Cases
 
 [[https://en.wikipedia.org/wiki/Use_case]]
 
