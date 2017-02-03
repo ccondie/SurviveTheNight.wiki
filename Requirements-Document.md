@@ -2,6 +2,8 @@
 
 __Survive the Night__ is a multiplayer survival game. To be continued...
 
+## Audience
+  
 # Scope
 
 These requirements cover what we expect to produce by the end of the semester.
@@ -68,6 +70,8 @@ The user interface will be as described.
 
 * Server will be backed up so that it can be restarted upon crash or closure
 
+# Priorities
+  
 # Aesthetics
   
 # Use Cases
