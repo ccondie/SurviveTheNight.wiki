@@ -160,10 +160,6 @@ The game will be played in a 2D bird's-eye view similar to what is seen.
  * Safety
  * Player Levels
  * Reliability
-  
-# Use Cases
-
-[[https://en.wikipedia.org/wiki/Use_case]]
 
 # Out of Scope Features
 
