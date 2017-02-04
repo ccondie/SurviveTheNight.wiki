@@ -1,6 +1,6 @@
 # Product Overview
 
-__Survive the Night__ is a multiplayer survival game. To be continued...
+__Survive the Night__ is a multiplayer survival game.
 
 ## Audience
 
