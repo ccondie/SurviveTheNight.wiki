@@ -5,12 +5,17 @@
 * Consider: instead of gender, players choose between 6 different colors of hair (red, yellow, green, blue, black, white), and there can't be duplicate colors in the same game
 
 ## Join Game
+* Currently: join a game
 
 ## Create Game
+* Currently: user becomes host and creates a game
 
 ## Leave Game
-  
-**Consider adding: Load Game (for when the host of a previously played game wants to revive a game)**
+* Currently: user leaves the game. If the host leaves the game, everyone gets kicked out, but the game can be resumed later
+
+## Load Game
+* Currently: not a thing
+* Consider: host revives old game and starts him out as the sole player, with others having the option to join
 
 # Player
 
@@ -27,4 +32,42 @@
 ## Collect Item
 * Currently: single click on item, then it goes to player inventory
 
-##
+## Craft Item
+* Currently: right click on item in inventory to show menu of items it can be crafted into. Newly crafted items go into the inventory.
+
+## Drop Item
+* Currently: right click on item in inventory to show menu of options, one option will be to drop the item. The item will appear on the map in front of the player.
+
+## Arrange Items in Inventory
+* Currently:
+  * Move item from inventory to belt (and vice versa)
+  * Move item from inventory to equipment (and vice versa)
+  * Rearrange order of belt
+  * Cycle active item in belt
+
+## Place Item
+* Currently: not the same as dropping, "placing" means putting an item on the map that others can interact with, but not pick up (like a turret, a newly crafted door, etc.)
+
+## Interact With Item
+* Currently:
+  * Left clicking on item performs default action
+  * Right clicking on item prompts menu of options for interaction (if there is more than one)
+
+# Game Mechanics
+
+## Switching to day
+* Currently: not defined
+* Consider:
+  * once the last zombie is killed
+  * after a certain time limit
+
+## Switching to night
+* Currently: one daytime timer runs out
+* Consider: how long is this timer?
+
+## Zombie movement
+* Currently:
+  * Zombies move in random vectors
+  * Zombies are attracted to sound, sight, and smell
+
+# Layout of Menus on Screen
