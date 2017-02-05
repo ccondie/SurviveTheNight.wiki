@@ -53,6 +53,12 @@
   * Left clicking on item performs default action
   * Right clicking on item prompts menu of options for interaction (if there is more than one)
 
+# Stamina
+* Currently: not defined
+* Consider:
+  * Stamina works as a "boost". Players use stamina to do "extra" tasks like running. Once stamina runs out, they can no longer perform extra tasks. Stamina recharges slowly and steadily of its own volition.
+  * Stamina restricts all movement. Players use more stamina running than walking. Stamina recharges slowly and steadily of its own volition. However, after the player has moved, stamina waits 2-3 seconds before starting to recharge.
+
 # Game Mechanics
 
 ## Switching to day
