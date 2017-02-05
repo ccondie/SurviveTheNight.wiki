@@ -50,6 +50,7 @@
   * Move item from inventory to equipment (and vice versa)
   * Rearrange order of belt
   * Cycle active item in belt
+* Consider: hot keys for cycling active item in belt (e.g. Q and E)
 
 ## Place Item
 * Currently: not the same as dropping, "placing" means putting an item on the map that others can interact with, but not pick up (like a turret, a newly crafted door, etc.)
