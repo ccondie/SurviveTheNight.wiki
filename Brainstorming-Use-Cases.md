@@ -21,7 +21,9 @@
 
 ## Move To Location
 * Currently: move to where user clicks. Single click to walk, double click to run.
-* Consider: hold down space bar to run. This prevents client from having to wait ~300ms every click to determine if it was a double click.
+* Consider: 
+  * make sure the "move button" is different than the "shoot" button, to avoid walking right up to a zombie if the user simply mis-clicks
+  * hold down space bar to run. This prevents client from having to wait ~300ms every click to determine if it was a double click.
 
 ## Attack
 * Currently: left-click on zombie to attack. Player will move just inside the required range (determined by his current weapon) to attack
