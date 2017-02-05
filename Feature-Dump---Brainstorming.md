@@ -1,3 +1,11 @@
+# User
+## Choose gender
+## Join game
+## Create game
+## Leave game
+# Player/Character
+## Move to location
+* Currently, we're saying one click to walk, double click to run
 ## Combat
 * Fire Arms
   * Pistols
