@@ -9,6 +9,8 @@
 ## Create Game
 
 ## Leave Game
+  
+**Consider adding: Load Game (for when the host of a previously played game wants to revive a game)**
 
 # Player
 
