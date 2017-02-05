@@ -30,6 +30,7 @@
 * Consider:
   * give margin of error for user mis-clicking on zombie (if they mean to shoot a zombie with a long-range weapon but accidentally click right next to it, they will move right next to the zombie)
   * make move button different that shoot button (e.g. left click to move, right click to shoot)
+  * player shoots in straight vector towards where they click, whether there is a zombie there or not. Guns hit first object in path, while grenades get lobbed directly to where they click. This implies a different moving button and shooting button
 
 ## Receive Damage
 * Currently: whenever zombie occupies adjacent square
