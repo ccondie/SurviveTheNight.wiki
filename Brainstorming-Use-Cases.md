@@ -24,7 +24,10 @@
 * Consider: hold down space bar to run. This prevents client from having to wait ~300ms every click to determine if it was a double click.
 
 ## Attack
-* Currently: click on zombie to attack. Player will move just inside the required range (determined by his current weapon) to attack
+* Currently: left-click on zombie to attack. Player will move just inside the required range (determined by his current weapon) to attack
+* Consider:
+  * give margin of error for user mis-clicking on zombie (if they mean to shoot a zombie with a long-range weapon but accidentally click right next to it, they will move right next to the zombie)
+  * make move button different that shoot button (e.g. left click to move, right click to shoot)
 
 ## Receive Damage
 * Currently: whenever zombie occupies adjacent square
