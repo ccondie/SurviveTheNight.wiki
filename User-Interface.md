@@ -9,3 +9,6 @@ The scope of this project would seek to accomplish a minimal UI with simply the 
 [[https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/ui/inventory_ui_equip_mock.png]]
 Above is the inventory UI. It provides a space for item storage and avatar equipment selection.
 
+### Inventory UI in context
+[[https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/ui/inventory_ui_in_context.png]]
+
