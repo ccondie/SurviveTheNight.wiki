@@ -3,4 +3,4 @@ Pert Chart
 
 Gantt Chart
 
-[[https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/Gantt.html]]
+[[https://docs.google.com/spreadsheets/d/1COqfZTOKDTmPm15i4iDqfH27UhcGUTjMGxXDnGD5IXQ/edit#gid=0]]
