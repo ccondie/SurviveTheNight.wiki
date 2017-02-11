@@ -1,4 +1,4 @@
-Pert Chart
+PERT Chart
   
 [[https://drive.google.com/open?id=0B4BVnwlQoXl1Tm5NRWs3ZXYtOGM]]
 
