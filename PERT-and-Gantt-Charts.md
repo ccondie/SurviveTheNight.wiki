@@ -1,6 +1,6 @@
 PERT Chart
   
-[[https://drive.google.com/open?id=0B4BVnwlQoXl1Tm5NRWs3ZXYtOGM]]
+[[https://www.lucidchart.com/documents/view/60f121f1-6f49-496a-b251-42eea33aeb48]]
 
 Gantt Chart
   
