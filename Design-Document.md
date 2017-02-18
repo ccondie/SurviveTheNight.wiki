@@ -10,11 +10,11 @@ TODO: Explain distributed servers design
 
 # User Interface
 
-TODO: More detail on UI
-
 [[User Interface]]
 
 # Model
+
+This class diagram explains the relationship between the various classes we will use in our model. The Map will be sent from the server to the client only the first time. From there on out, only the TokenManager will be sent to the client's model as well as the TimeOfDay.
 
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/model.png)
 
