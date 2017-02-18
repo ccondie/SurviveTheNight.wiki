@@ -1,4 +1,10 @@
-# MVP Design vs. Completed Product Design
+# Overview
+
+This design outlines the design for the finished product. The [MVP](Release-0.0.0-‐-MVP) is a single-player game and will not include the server-client relationship. However, the MVP's development will follow the design as closely as possible so that it will be a simpler matter of dividing the program into it's server and client components.
+
+Our game will follow a basic Model-View-Controller pattern.
+
+![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/MVC.png)
 
 # User Interface
 
@@ -20,5 +26,6 @@
 
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/ClientController.png)
 
-# Database Structure
-https://docs.google.com/document/d/1gjl4nx4HMOv-qS7bi25p8FbklUJcJkTnKDrWcRdKIgM/edit
+# Persistence
+  
+The game data will be persisted on a periodic interval as a precaution for failure and the data will also be persisted when the hosting player chooses to temporarily leave the game. These saved files can then be loaded to start the game where it was when last played.
