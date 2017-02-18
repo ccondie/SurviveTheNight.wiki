@@ -20,15 +20,19 @@ This class diagram explains the relationship between the various classes we will
 
 # Server Design
 
+Below is a conceptual outline of how the Server will be designed to manipulate the model and update the clients.
+
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/ServerController.png)
 
 # Interface Methods
 
-Communication between the server and the client will be with the WebSockets protocol.
+Communication between the server and the client will be with the WebSockets protocol. Below are the interface methods that will activate communication between the server and client.
 
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/InterfaceMethods.png)
 
 # Client Design
+
+Below is a conceptual outline of how the Client Controller will manipulate the model based on user input. Colors correspond with the Client interface methods in the Server-Client interface diagram.
 
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/ClientController.png)
 
