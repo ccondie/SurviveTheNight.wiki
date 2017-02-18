@@ -1,5 +1,10 @@
 ## View Screens Overview
-The game will have the following view screens: Map Screen, Inventory Screen, Select Item Screen, Belt Screen (which is in the bottom left corner of both the Inventory and Map Screens), and Main Menu Screen.
+The game will have the following view screens: 
+* Map Screen
+* Inventory Screen
+* Select Item Screen
+* Belt Screen (which is in the bottom left corner of both the Inventory and Map Screens)
+* Main Menu Screen.
 
 ## Map
 
