@@ -6,7 +6,11 @@ Our game will follow a basic Model-View-Controller pattern.
 
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/MVC.png)
 
+TODO: Explain distributed servers design
+
 # User Interface
+
+TODO: More detail on UI
 
 [[User Interface]]
 
@@ -19,6 +23,8 @@ Our game will follow a basic Model-View-Controller pattern.
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/ServerController.png)
 
 # Interface Methods
+
+Communication between the server and the client will be with the WebSockets protocol.
 
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/InterfaceMethods.png)
 
