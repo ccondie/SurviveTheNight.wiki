@@ -6,7 +6,7 @@
 
 # Model
 
-![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/Model.png)
+![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/model.png)
 
 # Server Design
 
