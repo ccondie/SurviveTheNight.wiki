@@ -6,19 +6,19 @@
 
 # Model
 
-![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/model.png)
+![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/Model.png)
 
 # Server Design
 
-![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/servercontroller.png)
+![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/ServerController.png)
 
 # Interface Methods
 
-![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/interfacemethods.png)
+![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/TnterfaceMethods.png)
 
 # Client Design
 
-![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/clientcontroller.png)
+![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/ClientController.png)
 
 # Database Structure
 https://docs.google.com/document/d/1gjl4nx4HMOv-qS7bi25p8FbklUJcJkTnKDrWcRdKIgM/edit
