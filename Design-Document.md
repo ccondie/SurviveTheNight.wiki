@@ -6,7 +6,7 @@ Our game will follow a basic Model-View-Controller pattern.
 
 ![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/MVC.png)
 
-TODO: Explain distributed servers design
+The product will use listen server, that run in the same process as the game client.
 
 # User Interface
 
