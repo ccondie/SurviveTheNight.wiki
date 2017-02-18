@@ -14,7 +14,7 @@
 
 # Interface Methods
 
-![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/TnterfaceMethods.png)
+![!!!IMAGE NOT LOADED!!!](https://github.com/ccondie/SurviveTheNight/blob/master/wiki_assets/design_document/InterfaceMethods.png)
 
 # Client Design
 
