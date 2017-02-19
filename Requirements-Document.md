@@ -80,7 +80,7 @@ These requirements cover what we expect to produce by the end of the semester.
 
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.1.1. Open/close/lock/unlock doors
 
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.1.2. When there are more possible actions than just one default action, right clicking on an item will cause a menu to appear, from which the user can select their desired action
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.1.2. When there are more possible actions than just one default action, right clicking on &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;an item will cause a menu to appear, from which the user can select their desired action
 
 11. Player Levels
 
