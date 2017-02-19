@@ -90,6 +90,34 @@ These requirements cover what we expect to produce by the end of the semester.
   
   12.1. When joining a game for the first time the player can select the gender of their avatar.
 
+# Minimum Viable Product
+
+Before adding any other features, we will produce a very simple working version of the game. Once this is done, we can add the other features to it. This minimum viable product will have the following features:
+
+* Ability to load/control character
+* Single Player
+* Mouse interaction
+  * Left click to move
+  * Left click on enemy to attack
+* Fixed Map
+  * No bigger than can be seen all at once
+  * Grid where each member (wall, player, window, zombie) is one block
+* Map obstacles
+  * Walls
+    * Indestructible
+    * Impassable
+  * Doors
+    * Indestructible
+    * Conditionally passable blocks
+  * Windows - **Maybe push to next release**
+    * Indestructible
+    * Impassable
+    * Does not interrupt LOS
+* Spawn zombies
+* Move zombies
+* Turn control
+* Attack capability
+
 # User Interface 
 
 The user interface will be as described.
