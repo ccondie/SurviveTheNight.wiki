@@ -76,11 +76,11 @@ These requirements cover what we expect to produce by the end of the semester.
 
 10. Item interaction
 
-  10.1 Players can interact with certain items on the map
+  * Players can interact with certain items on the map
 
-    10.1.1 Open/close/lock/unlock doors
+    * Open/close/lock/unlock doors
 
-    10.1.2 When there are more possible actions than just one default action, right clicking on an item will cause a menu to appear, from which the user can select their desired action
+    * When there are more possible actions than just one default action, right clicking on an item will cause a menu to appear, from which the user can select their desired action
 
 11. Player Levels
 
