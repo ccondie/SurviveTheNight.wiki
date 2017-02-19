@@ -94,29 +94,26 @@ These requirements cover what we expect to produce by the end of the semester.
 
 Before adding any other features, we will produce a very simple working version of the game. Once this is done, we can add the other features to it. This minimum viable product will have the following features:
 
-* Ability to load/control character
-* Single Player
-* Mouse interaction
-  * Left click to move
-  * Left click on enemy to attack
-* Fixed Map
-  * No bigger than can be seen all at once
-  * Grid where each member (wall, player, window, zombie) is one block
-* Map obstacles
-  * Walls
+1. Ability to load/control character for single-player game
+2. Mouse interaction
+  2.1. Left click to move
+  2.2. Left click on enemy in adjacent tile to attack
+3. Fixed Map -- No bigger than can be seen all at once
+  3.1. Grid where each member (wall, player, window, zombie) is one block
+4. Map obstacles
+  4.1. Walls
     * Indestructible
     * Impassable
-  * Doors
+  4.2. Doors
     * Indestructible
     * Conditionally passable blocks
-  * Windows - **Maybe push to next release**
-    * Indestructible
-    * Impassable
-    * Does not interrupt LOS
-* Spawn zombies
-* Move zombies
-* Turn control
-* Attack capability
+5. Zombies
+  5.1. Spawn zombies
+  5.2. Simple zombie movement A.I.
+  5.3. Zombies can attack player in adjacent tile.
+6. Turn control
+  6.1. Player actions will cost stamina
+  6.2. A slowly re-filling stamina meter will keep track of player stamina
 
 # User Interface 
 
