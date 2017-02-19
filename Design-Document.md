@@ -38,4 +38,4 @@ Below is a conceptual outline of how the Client Controller will manipulate the m
 
 # Persistence
   
-The game data will be persisted on a periodic interval as a precaution for failure and the data will also be persisted when the hosting player chooses to temporarily leave the game. These saved files can then be loaded to start the game where it was when last played.
+The game data will be persisted on a periodic interval as a precaution for failure and the data will also be persisted when the hosting player chooses to temporarily leave the game. These saved files can then be loaded to start the game where it was when last played. We will use Unity's serialization tools for saving and loading.
