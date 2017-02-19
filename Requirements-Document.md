@@ -16,7 +16,7 @@ These requirements cover what we expect to produce by the end of the semester.
 
 1. Large Fixed Map
   
-  1.1  The map will be sufficiently large for 5 players to cohabitate. The map will have an initial token state. Although the map tokens can change in game, every game will have the same inital token state. The map's terrain will not change in-game and will always be the same.
+  + 1.1  The map will be sufficiently large for 5 players to cohabitate. The map will have an initial token state. Although the map tokens can change in game, every game will have the same inital token state. The map's terrain will not change in-game and will always be the same.
   
 2. Combat
   
