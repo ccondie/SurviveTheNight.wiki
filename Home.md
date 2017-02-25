@@ -5,6 +5,7 @@ Welcome to the Survive The Night wiki!
 * [[Requirements Document]]
 * [[PERT and Gantt Charts]]
 * [[Design Document]]
+* [[Test Plan & Specification]]
 
 ## Release Roadmap
 * [0.0.0 - Minimal Viable Product](https://github.com/ccondie/SurviveTheNight/wiki/Release-0.0.0-%E2%80%90-MVP)
