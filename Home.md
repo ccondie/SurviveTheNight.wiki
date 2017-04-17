@@ -23,6 +23,7 @@ Welcome to the Survive The Night wiki!
 * [[Meeting Notes]]
 * [[Feature Dump]]
 * [[Visual Style Reference]]
+* [Backup Video](https://www.youtube.com/watch?v=APEBSi4zxTY)
 
 ## Team Members
 * Clayton Condie -- Chief Architect
